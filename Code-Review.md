@@ -1,9 +1,11 @@
 ## Code Review
 
-steps:
-- title: What is GitHub?
-  description: After watching this video, close the first issue in your repository.
-  video: https://www.youtube.com/embed/SI_ve7ezHVQ
+title: CS 499 Code Review
+
+description: Review of three artifacts before enhancements for my ePortfolio
+
+video: https://www.youtube.com/embed/SI_ve7ezHVQ
+
 
 
 
